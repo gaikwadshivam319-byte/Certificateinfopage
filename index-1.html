@@ -1,0 +1,137 @@
+<html>
+    <head>
+        <title>Certificate Info Page</title>
+    </head>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            width: 350px;
+            padding: 25px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+            color: #fff;
+            text-align: center;
+        }
+
+        .logo {
+            width: 70px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .info {
+            text-align: left;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            background: rgba(255,255,255,0.2);
+            padding: 10px;
+            border-radius: 10px;
+            margin: 8px 0;
+        }
+
+        .status {
+            color: #00ff88;
+            font-weight: bold;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 12px;
+            width: 100%;
+            border: none;
+            border-radius: 20px;
+            background: #ff7f7f;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #ff5c5c;
+        }
+
+        .message {
+            margin-top: 15px;
+            color: #00ff88;
+            font-weight: bold;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <img src="https://th.bing.com/th/id/OIP.wnOzeCcyWgNYMfkYAXE03wAAAA?w=146&h=150&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="logo">
+    <h2>Certificate Information</h2>
+
+    <div class="info">
+
+        <div class="row">
+            <div>Name</div>
+            <div>Shivam Gaikwad</div>
+        </div>
+
+        <div class="row">
+            <div>Certificate ID</div>
+            <div>CERT12345</div>
+        </div>
+
+        <div class="row">
+            <div>Course</div>
+            <div>Web Development</div>
+        </div>
+
+        <div class="row">
+            <div>Issued Date</div>
+            <div>25 March 2026</div>
+        </div>
+
+        <div class="row">
+            <div>Issued By</div>
+            <div>Government Polytechnic, Solapur</div>
+        </div>
+
+        <div class="row">
+            <div>Status</div>
+            <div class="status">✔ Valid</div>
+        </div>
+
+    </div>
+
+    <button class="btn" onclick="downloadMsg()">Download Certificate</button>
+
+    <div class="message" id="msg">✔ Download Successful</div>
+</div>
+
+<script>
+    function downloadMsg() {
+        document.getElementById("msg").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
